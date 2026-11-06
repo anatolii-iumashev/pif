@@ -80,7 +80,7 @@ pl-chat/
 - **[1. База и вводные](src/content/docs/basics/index.md)** — с чего начать, базовая психологическая грамотность
   - [Что такое психика](src/content/docs/basics/what-is-psyche.md) — сознание, бессознательное и модель Фрейда
   - [Эмоции и потребности](src/content/docs/basics/emotions-and-needs.md) — эмоциональная грамотность и 6 групп потребностей
-  - [Карма, самскары и свобода выбора](src/content/docs/basics/karma-and-samskara.md) — духовная модель повторяющихся побуждений и действий
+  - [Карма, самскары и свобода выбора](src/content/docs/basics/karma-and-samskara.md) — духовная модель повторяющихся побуждений: устройство ума, виды самскар, пауза между импульсом и поступком
 - **[2. Проблематика и Use cases](src/content/docs/use-cases/index.md)** — типовые запросы: тревога, депрессия, кризисы, отношения
   - [Тревога, страхи, фобии](src/content/docs/use-cases/anxiety-fears.md) — виды расстройств, КПТ, экспозиция
   - [Депрессия, апатия, выгорание](src/content/docs/use-cases/depression-burnout.md) — как различить и что делать
@@ -97,6 +97,7 @@ pl-chat/
     - [Бхакти-йога](src/content/docs/practices/yoga/bhakti-yoga.md) — путь любви и преданности
     - [Раджа-йога](src/content/docs/practices/yoga/raja-yoga.md) — путь медитации и управления умом
     - [Хатха-йога](src/content/docs/practices/yoga/hatha-yoga.md) — путь тела и дыхания
+    - [Ягья](src/content/docs/practices/yoga/yagya.md) — служение как стиль жизни: четыре вида подношения
 - **[4. Цитаты великих людей](src/content/docs/quotes/index.md)** — 78 записей от 21 автора по десяти темам
   - [Самопознание и внутренняя работа](src/content/docs/quotes/self-knowledge.mdx)
   - [Смерть и Жизнь](src/content/docs/quotes/memento-mori.mdx)

@@ -131,3 +131,13 @@ Chronological log of all wiki operations.
 ## [2026-10-11] update | Название и подпись в шапке сайта
 
 - Название сайта заменено на Pifai; под ним добавлена подпись «Психология и философия + БЗ + ИИ».
+
+## [2026-11-06] ingest | Карма: механизм, устройство ума, ягья
+
+- Источник: raw/inbox/kk.md → raw/2026/1106/kk.md (структурированная версия той же лекции о карме)
+- Углублена страница basics/karma-and-samskara.md: два режима действия (пратьяя-мулака / самскара-мулака), устройство ума (махат-таттва, ахам-таттва, читта и её три слоя), три вида самскар, чёрная/белая/нейтральная карма, дагда-биджа, психологическое прочтение и оговорки о метафизике
+- Создана practices/yoga/yagya.md — четыре вида ягьи, метафора длинных ложек, грех несовершённого, яма и нияма, крипа и мокша, границы служения
+- Созданы глоссарные статьи: glossary/chitta.md, glossary/yama-niyama.md
+- Обновлены: glossary/index.md, glossary/karma.md, glossary/samskara.md, glossary/vasana.md, glossary/yajna.md, glossary/gunas.md, glossary/moksha.md, glossary/kripa.md, glossary/dagdha-bija.md
+- Обновлены: practices/yoga/index.md (родственные практики), practices/yoga/karma-yoga.md (четыре принципа праведного действия), practices/yoga/raja-yoga.md, practices/index.md, basics/index.md, index.md, README.md
+- Метафизические положения (прошлые жизни, наследственная карма, воровство кармы) помечены как положения традиции.
